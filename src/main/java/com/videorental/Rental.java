@@ -9,6 +9,10 @@ class Rental {
 		this.daysRented = daysRented;
 	}
 
+	public double getCharge() {
+        return movie.getChargeFor(getDaysRented());
+	}
+
 	public int getDaysRented() {
 		return daysRented;
 	}
